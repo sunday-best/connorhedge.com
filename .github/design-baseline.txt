@@ -1,0 +1,5 @@
+.body | background-color: #212322 → var(--site-ink)
+.navbar-link | color: #212322 → var(--site-ink)
+.navbar-link.contact | background-color: #fdcc2f → var(--site-accent)
+.navbar-link.contact | color: #212322 → var(--site-ink)
+.work-link:hover | background-color: #fdcc2f → var(--site-accent)
